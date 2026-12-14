@@ -1,16 +1,13 @@
-# Time-series-Generative-adversarial-Networks-analysis
-- coding from paper
-- 
-> **📄 Reference Paper:** [A Financial Data Analysis Method](A_Financial_Data_Analysis_Method_Based_on_Time-Series_Generative_Adversarial_Network_and_Decomposition_Learning.pdf) — Core methodology and paper referenced in this repository.
+# Time-Series Generative Adversarial Networks Analysis
 
-requirement need to follow: 
+Implementation based on the referenced research paper.
 
-### 0. upload src , __pycache__ , config , to your Google Drive and mount it to Colab 
+* **Reference Paper:** [A Financial Data Analysis Method](A_Financial_Data_Analysis_Method_Based_on_Time-Series_Generative_Adversarial_Network_and_Decomposition_Learning.pdf) — Core methodology and paper referenced in this repository.
 
-### i. select T4 GPU for training 
+## Setup & Usage
 
-### ii. restart after adjusting hyperparameters 
-
-### iii. run the notebook from the top to the bottom
-
-### iv. if you want to run this notebook outside of Colab, change the path in the very first cell to your own Google Drive path 
+1. Upload the `src` and `config` folders to your Google Drive and mount Drive in Google Colab.
+2. Select a **T4 GPU** runtime for training.
+3. Restart the runtime after adjusting any hyperparameters.
+4. Run all notebook cells from top to bottom.
+5. **Running locally (outside Colab):** Update the data and module paths in the first cell to match your local directory.
