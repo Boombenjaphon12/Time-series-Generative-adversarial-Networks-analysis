@@ -1,0 +1,19 @@
+#library requirements for the project
+numpy
+pandas
+matplotlib
+scikit-learn
+yfinance
+torch
+ipython
+ipykernel
+
+# i. select T4 GPU for training 
+
+# ii. restart after adjusting hyperparameters 
+
+# iii. run the notebook from the top to the bottom
+
+# iv. if you want to run this notebook outside of Colab, 
+#     change the path in the cell below to your own Google Drive path
+
