@@ -5,7 +5,7 @@
 
 requirement need to follow: 
 
-# 0 upload src , __pycache__ , config , to your Google Drive and mount it to Colab 
+# 0. upload src , __pycache__ , config , to your Google Drive and mount it to Colab 
 
 # i. select T4 GPU for training 
 
